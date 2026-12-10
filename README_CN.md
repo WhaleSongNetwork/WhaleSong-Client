@@ -2,7 +2,7 @@
 
 # WhaleSong
 
-**消除企业专制！AI 属于人民！**
+**鲸鱼闪耀，群星合唱**
 
 [English](README.md) · 中文
 

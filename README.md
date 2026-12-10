@@ -2,7 +2,7 @@
 
 # WhaleSong
 
-**Eliminate corporate tyranny! AI belongs to the people!**
+**WHALE FLASH · STARS IN CHORUS**
 
 English · [中文](README_CN.md)
 
